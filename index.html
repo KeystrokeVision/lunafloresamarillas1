@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="img/flowers.png" type="image/x-icon">
+    <title>Flowers</title>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.0/tsparticles.bundle.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background-color: rgb(231, 0, 138);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: rgb(255, 255, 255);
+        }
+
+        #tsparticles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        .greetings span {
+            font-size: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <div id="tsparticles"></div>
+
+    <div class="greetings">
+        <span>L</span>
+        <span>U</span>
+        <span>N</span>
+        <span>A</span>
+    </div>
+    <div class="description">
+        <span>presiona el boton</span>
+    </div>
+    <div class="button">
+        <button class="botones">
+            <a href="flower.html" style="color: #ff0000;"> 💗 </a>
+        </button>
+    </div>
+
+    <script>
+        tsParticles.load("tsparticles", {
+            background: { color: { value: "#000000" } },
+            particles: {
+                number: { value: 150 },
+                color: { value: "#ffffff" },
+                shape: { type: "circle" },
+                opacity: { value: 0.5 },
+                size: { value: 2.5 },
+                move: {
+                    enable: true,
+                    speed: 1.5,
+                    direction: "none",
+                    random: false,
+                    straight: false,
+                    outModes: "out",
+                    trail: {
+                        enable: true,
+                        length: 20,
+                        fillColor: "#000"
+                    }
+                }
+            },
+            interactivity: {
+                events: {
+                    onHover: { enable: true, mode: "repulse" },
+                    onClick: { enable: true, mode: "push" }
+                },
+                modes: {
+                    push: { particles_nb: 4 }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
